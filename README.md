@@ -30,4 +30,8 @@ One person, several AI agents, one place to give orders. Management calls it **[
 </tr>
 </table>
 
+### STILL AT THE PRINTERS
+
+**Agent Dispatcher**: ask a question in Azure DevOps, and an agent on your own computer looks into it in the right project folder and drafts an answer. You are the editor. An open source edition is planned.
+
 <sub>**CORRECTIONS:** Yesterday's edition said it worked on my machine. It did.</sub>
