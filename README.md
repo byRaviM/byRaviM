@@ -7,6 +7,12 @@
 
 **[Dawnsheet](https://github.com/byRaviM/Dawnsheet)** makes a fresh newspaper for your e-reader every morning, from the feeds you pick. It runs on your own computer. An AI can play editor, but the presses also roll without one.
 
+### NEW PASSPORT KNOWS WHERE YOU'VE BEEN, REFUSES TO TELL THE INTERNET
+
+**[Roam](https://github.com/byRaviM/roam)** is an Android app that keeps your travels on your phone. Countries fill with ink on a globe, every visit leaves a stamp, and a widget counts the days to the next trip. It has no account, no server and no internet access.
+
+<a href="https://github.com/byRaviM/roam"><img src="https://raw.githubusercontent.com/byRaviM/roam/main/docs/pictures/hero-wide.webp" width="100%" alt="An open passport. On the left page, a globe with visited countries in dark ink and stamps for France, Morocco and Iceland. On the right page: Roam, a passport for everywhere you've been, kept on your phone."></a>
+
 <table>
 <tr>
 <td width="50%" valign="top">
